@@ -4,7 +4,7 @@
 Which states carry the heaviest burden of adult diabetes, how has the national rate changed in recent years, and where should public health programs focus first?
 
 ## Dashboard
-**Live dashboard:** https://public.tableau.com/views/AdultDiabetesPrevalenceUS2023/Dashboard1
+**Live dashboard:** https://public.tableau.com/app/profile/ardra.sivi/viz/AdultDiabetesPrevalenceUS2023/Dashboard1
 
 [Dashboard screenshot](outputs/dashboard.png)
 
